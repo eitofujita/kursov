@@ -1,0 +1,3 @@
+case,verification_result,settings_time_ms,witness_time_ms,proof_time_ms,verify_time_ms,note
+Honest,PASSED,115.53,62.92,4512.56,44.6,Expected pass.
+Tampered proof,FAILED,-,-,-,-,Tampered proof rejected with error: Failed to run verify: [pfsys] failed to load the proof: invalid number at line 1 column 8763

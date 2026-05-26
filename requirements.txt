@@ -1,0 +1,6 @@
+ezkl
+onnx
+torch
+onnxscript
+kagglehub
+pillow

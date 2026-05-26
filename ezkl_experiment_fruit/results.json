@@ -1,0 +1,20 @@
+[
+  {
+    "case": "Honest",
+    "verification_result": "PASSED",
+    "settings_time_ms": 661.75,
+    "witness_time_ms": 627.24,
+    "proof_time_ms": 62694.91,
+    "verify_time_ms": 95.17,
+    "note": "Expected pass."
+  },
+  {
+    "case": "Tampered proof",
+    "verification_result": "FAILED",
+    "settings_time_ms": "-",
+    "witness_time_ms": "-",
+    "proof_time_ms": "-",
+    "verify_time_ms": "-",
+    "note": "Tampered proof rejected with error: Failed to run verify: [halo2] The constraint system is not satisfied"
+  }
+]

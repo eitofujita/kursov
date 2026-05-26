@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.cursor/
+*.swp
+*~
+
+# Logs & one-off scripts
+*.log
+prove_only.py
+prove_time_report.txt
+ezkl_fruit_setup
+
+# Dataset (re-download via prepare_fruit_dataset.py)
+learn/data/fruits/
+
+# ezkl: large or regeneratable (keep results.json, results.csv, proof.bin, settings.json, model.onnx, input.json)
+**/pk.key
+**/vk.key
+**/kzg.srs
+**/witness.json
+**/model.compiled
+**/*.onnx.data
